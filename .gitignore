@@ -1,0 +1,53 @@
+# Source is under heges_lite; never publish local installations/models.
+.venv/
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+models/
+.cache/
+cache/
+output/
+outputs/
+exports/
+logs/
+temp/
+tmp/
+*.ply
+*.obj
+*.task
+*.bin
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.download
+*.partial
+*.log
+
+# Old distribution archives and binary dependency packages are not source.
+*.zip
+*.7z
+*.tar
+*.gz
+*.whl
+
+# Existing saved views/captures are local output, not application assets.
+/heges_lite/surface.png
+/heges_lite/hand.png
+
+# Local secrets/configuration must be reviewed separately, not uploaded.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+secrets*.json
+.DS_Store
+Thumbs.db
